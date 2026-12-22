@@ -1,0 +1,10 @@
+{
+  "object": "snapshots/opaque-20261222T212245Z.enc",
+  "sha256": "21cc6f978ee8a0c7c68d0b720bc321022cb8b805a2d06be4b3301f2fdbaca47d",
+  "bytes": 54773887,
+  "files": 5207,
+  "sealed_at": "20261222T212245Z",
+  "kind": "opaque",
+  "scheme": "agent.replication.seal (AES-GCM, per-machine key)",
+  "note": "ciphertext only; the key never leaves the source machine"
+}
