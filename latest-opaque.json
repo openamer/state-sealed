@@ -1,9 +1,9 @@
 {
-  "object": "snapshots/opaque-20261222T212245Z.enc",
-  "sha256": "21cc6f978ee8a0c7c68d0b720bc321022cb8b805a2d06be4b3301f2fdbaca47d",
-  "bytes": 54773887,
-  "files": 5207,
-  "sealed_at": "20261222T212245Z",
+  "object": "snapshots/opaque-20261224T065941Z.enc",
+  "sha256": "c3dadc944b174d520fd5aa2e47e571a1176a6eab886eefc606ebf9b881e8b769",
+  "bytes": 54934420,
+  "files": 5256,
+  "sealed_at": "20261224T065941Z",
   "kind": "opaque",
   "scheme": "agent.replication.seal (AES-GCM, per-machine key)",
   "note": "ciphertext only; the key never leaves the source machine"
